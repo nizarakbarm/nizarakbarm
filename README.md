@@ -4,6 +4,7 @@
 
 **Nizar Akbar Meilani** — Yogyakarta, Indonesia
 
+[![Website](https://img.shields.io/badge/nizarakbar.com-0a66c2?style=flat&logo=googlechrome&logoColor=white)](https://nizarakbar.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-nizarakbarm-0a66c2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/nizarakbarm)
 [![Email](https://img.shields.io/badge/email-nizarakbarm04%40gmail.com-333333?style=flat&logo=gmail&logoColor=white)](mailto:nizarakbarm04@gmail.com)
 
@@ -38,6 +39,7 @@ Sysadmin at DomaiNesia, 8 years in web hosting operations — 4 of them running 
 | [`Nginx-Wordpress-Provision`](https://github.com/nizarakbarm/Nginx-Wordpress-Provision) | Nginx + WordPress provisioning template |
 | [`ModSecExcluder`](https://github.com/nizarakbarm/ModSecExcluder) | Per-user/domain ModSecurity rule-ID exclusion for WHM/cPanel |
 | [`Cloudflareddos`](https://github.com/nizarakbarm/Cloudflareddos) | Cloudflare domain onboarding + under-attack mode from Python |
+| [`personal-website`](https://github.com/nizarakbarm/personal-website) | Personal site at [nizarakbar.com](https://nizarakbar.com) — Rust/Actix, self-hosted on OpenResty |
 
 <details>
 <summary>🧰 Stack</summary>
